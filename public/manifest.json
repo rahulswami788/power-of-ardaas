@@ -1,0 +1,16 @@
+{
+  "short_name": "Ardaas",
+  "name": "Power Of Ardaas Astrology",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#F8F5EF",
+  "theme_color": "#26134D",
+  "display": "standalone",
+  "orientation": "portrait"
+}
