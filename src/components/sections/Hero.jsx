@@ -66,11 +66,21 @@ export default function Hero() {
             With <span className="text-brand-gold italic">Pure Ardaas</span>
           </motion.h1>
 
+          <motion.div 
+            variants={itemVariants}
+            className="p-4 rounded-xl border border-brand-orange/30 bg-brand-orange/10 text-brand-cream text-sm md:text-base font-semibold leading-relaxed max-w-[55ch] shadow-lg flex items-start gap-3"
+          >
+            <span className="text-brand-orange text-xl md:text-2xl mt-0.5 select-none">⚠️</span>
+            <p className="text-brand-cream/95">
+              ਅਨਪੜ੍ਹ ਪਾਖੰਡੀ ਬਾਬਿਆਂ, ਮੌਲਵੀਆਂ ਅਤੇ ਅਘੋਰੀਆਂ ਦੇ ਚੱਕਰ ਵਿੱਚ ਫਸ ਕੇ ਬਰਬਾਦ ਹੋ ਚੁੱਕੇ ਲੋਕ ਇੱਕ ਵਾਰ ਜ਼ਰੂਰ ਗੱਲ ਕਰੋ।
+            </p>
+          </motion.div>
+
           <motion.p 
             variants={itemVariants}
             className="text-brand-cream/90 text-base md:text-lg leading-relaxed max-w-[50ch]"
           >
-            Consult directly with Bibi Ranjit Kaur. Over 25 years of authentic Vedic astrology, chakra alignment, and prayer services (Ardaas) to clear life obstacles.
+            Consult directly with Bibi Ranjit Kaur. Over 45 years of authentic Vedic astrology, chakra alignment, and prayer services (Ardaas) to clear life obstacles.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -110,7 +120,7 @@ export default function Hero() {
           >
             <div className="flex items-center gap-2">
               <span className="text-brand-gold">✓</span>
-              <span className="text-xs uppercase tracking-wider text-brand-cream/80 font-bold">25+ Years Legacy</span>
+              <span className="text-xs uppercase tracking-wider text-brand-cream/80 font-bold">45+ Years Legacy</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-brand-gold">✓</span>

@@ -36,7 +36,7 @@ export default {
     const hasAnimated = ref(false);
 
     const stats = ref([
-      { id: 1, label: 'Years Experience', targetValue: 25, currentValue: 0, suffix: '+' },
+      { id: 1, label: 'Years Experience', targetValue: 45, currentValue: 0, suffix: '+' },
       { id: 2, label: 'Clients Guided', targetValue: 15000, currentValue: 0, suffix: '+' },
       { id: 3, label: 'Success Rate', targetValue: 99, currentValue: 0, suffix: '%' },
       { id: 4, label: 'Avg Response Time', targetValue: 30, currentValue: 0, suffix: ' min.' }

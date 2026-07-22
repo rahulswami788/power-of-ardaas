@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 export default function TrustStrip() {
   const trustItems = [
     { label: 'Rating', val: '4.9 ★★★★★', desc: 'Google Reviews' },
-    { label: 'Experience', val: '25+ Years', desc: 'Active Legacy' },
+    { label: 'Experience', val: '45+ Years', desc: 'Active Legacy' },
     { label: 'Assisted', val: '15,000+ Clients', desc: 'Worldwide' },
     { label: 'Response', val: 'Under 30 Min.', desc: 'Average Delay' },
     { label: 'Security', val: '100% Confidential', desc: 'Total Privacy' },

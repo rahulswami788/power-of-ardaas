@@ -3,7 +3,7 @@ export const faqData = [
     id: 'faq-1',
     category: 'General',
     question: 'Who is Bibi Ranjit Kaur?',
-    answer: 'Bibi Ranjit Kaur is a highly respected spiritual guide, Vedic astrologer, and prayer practitioner with over 25 years of experience. Rooted in Indian and Punjabi heritage, she provides direct, compassionate astrology and Ardaas-based guidance to clients worldwide.'
+    answer: 'Bibi Ranjit Kaur is a highly respected spiritual guide, Vedic astrologer, and prayer practitioner with over 45 years of experience. Rooted in Indian and Punjabi heritage, she provides direct, compassionate astrology and Ardaas-based guidance to clients worldwide.'
   },
   {
     id: 'faq-2',

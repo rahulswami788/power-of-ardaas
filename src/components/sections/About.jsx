@@ -24,18 +24,25 @@ export default function About() {
             eyebrow="BIOGRAPHY & LEGACY" 
             title="The Guiding Light — Bibi Ranjit Kaur" 
             align="left"
-            className="mb-6"
+            className="mb-2"
           />
+          
+          <div className="text-brand-orange font-bold text-base md:text-lg border-l-2 border-brand-orange pl-3 py-1 mb-6 italic">
+            "ਸੱਚੇ ਮਨ ਨਾਲ ਕੀਤੀ ਅਰਦਾਸ ਅਤੇ ਸਹੀ ਗ੍ਰਹਿ ਉਪਾਅ ਹਰ ਮੁਸ਼ਕਿਲ ਨੂੰ ਆਸਾਨ ਕਰ ਦਿੰਦੇ ਹਨ।"
+          </div>
           
           <div className="space-y-4 text-gray-800 dark:text-brand-cream-dark leading-relaxed text-base md:text-lg">
             <p>
-              Born and nurtured in a family with deep spiritual values in Punjab, <strong>Bibi Ranjit Kaur</strong> realised her connection to cosmic energies and intuitive healing at a young age. She has spent the past 25 years studying the ancient Vedic scriptures and planetary configurations.
+              Born and nurtured in a family with deep spiritual values in Punjab, <strong>Bibi Ranjit Kaur</strong> realised her connection to cosmic energies and intuitive healing at a young age. She has spent the past 45 years studying the ancient Vedic scriptures and planetary configurations.
             </p>
             <p>
               Instead of treating astrology as a commercialized tool, Bibi Ji handles every chart as a map of a soul's karma. She combines precise predictions with the <strong>power of dedicated Ardaas</strong> (deeply focused spiritual prayers) to dissolve negative planetary blockages.
             </p>
             <p>
               Under her guidance, thousands of people facing love problems, business failures, family rifts, and unexplained negative influences have recovered their direction and happiness.
+            </p>
+            <p className="text-brand-purple dark:text-brand-gold font-semibold italic text-sm md:text-base mt-2">
+              ਬੀਬੀ ਜੀ ਦੇ 45 ਸਾਲਾਂ ਦੇ ਤਜ਼ਰਬੇ ਅਤੇ ਰੂਹਾਨੀ ਸ਼ਕਤੀ ਸਦਕਾ ਅਨੇਕਾਂ ਲੋਕ ਆਪਣਾ ਜੀਵਨ ਖੁਸ਼ਹਾਲ ਬਣਾ ਚੁੱਕੇ ਹਨ।
             </p>
           </div>
 
@@ -93,7 +100,7 @@ export default function About() {
           {/* Quick statistics chips */}
           <div className="grid grid-cols-3 gap-3">
             <div className="glass-panel p-3 rounded-card text-center border-brand-gold/25">
-              <span className="font-serif font-bold text-xl text-brand-orange">25+</span>
+              <span className="font-serif font-bold text-xl text-brand-orange">45+</span>
               <p className="text-[9px] uppercase tracking-wider text-gray-700 dark:text-brand-cream-dark/90 mt-0.5">Years Service</p>
             </div>
             <div className="glass-panel p-3 rounded-card text-center border-brand-gold/25">

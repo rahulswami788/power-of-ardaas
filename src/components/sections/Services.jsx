@@ -82,9 +82,15 @@ export default function Services() {
                     </div>
                   )}
 
-                  <h3 className="font-serif font-bold text-xl md:text-2xl text-brand-purple dark:text-brand-cream mb-3 group-hover:text-brand-orange transition-colors duration-300">
+                  <h3 className="font-serif font-bold text-xl md:text-2xl text-[#26134D] dark:text-brand-cream mb-1.5 group-hover:text-brand-orange transition-colors duration-300">
                     {service.name}
                   </h3>
+
+                  {service.punjabiLine && (
+                    <span className="text-brand-orange dark:text-brand-gold font-semibold text-xs md:text-[13px] leading-relaxed mb-3 block italic">
+                      {service.punjabiLine}
+                    </span>
+                  )}
 
                   <p className="text-gray-700 dark:text-brand-cream-dark/95 text-xs md:text-sm leading-relaxed">
                     {service.shortDescription}
@@ -145,10 +151,15 @@ export default function Services() {
                     {selectedService.icon}
                   </span>
                   <div>
-                    <h3 className="font-serif font-bold text-2xl md:text-3xl text-brand-purple dark:text-brand-gold">
+                    <h3 className="font-serif font-bold text-2xl md:text-3xl text-brand-purple dark:text-brand-gold leading-tight">
                       {selectedService.name}
                     </h3>
-                    <span className="text-xs text-brand-orange uppercase tracking-widest font-bold">Astrology Consultation</span>
+                    {selectedService.punjabiLine && (
+                      <p className="text-brand-orange dark:text-brand-gold font-semibold text-xs md:text-sm mt-1 mb-1 leading-relaxed italic">
+                        {selectedService.punjabiLine}
+                      </p>
+                    )}
+                    <span className="text-[10px] text-gray-500 dark:text-brand-cream-dark/70 uppercase tracking-widest font-bold block mt-1">Astrology Consultation</span>
                   </div>
                 </div>
 

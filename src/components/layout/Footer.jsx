@@ -70,7 +70,7 @@ export default function Footer() {
             {siteConfig.tagline}
           </p>
           <p className="text-xs text-brand-cream/70 leading-relaxed max-w-[25ch]">
-            Guiding lives through authentic Vedic astrology and powerful Ardaas. Over 25 years of spiritual service.
+            Guiding lives through authentic Vedic astrology and powerful Ardaas. Over 45 years of spiritual service.
           </p>
           <div className="flex gap-4 pt-2">
             <a href={siteConfig.socialLinks.facebook} target="_blank" rel="noopener noreferrer" className="w-6 h-6 rounded-full border border-brand-gold/30 flex items-center justify-center text-xs hover:bg-brand-gold hover:text-brand-purple transition-all duration-300">

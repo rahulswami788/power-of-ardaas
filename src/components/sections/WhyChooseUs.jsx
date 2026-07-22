@@ -21,8 +21,8 @@ export default function WhyChooseUs() {
     },
     {
       num: '04',
-      title: '25+ Years Verified Legacy',
-      desc: 'Over 25 years of dedicated spiritual service and astrological calculations backed by registration certificates.'
+      title: '45+ Years Verified Legacy',
+      desc: 'Over 45 years of dedicated spiritual service and astrological calculations backed by registration certificates.'
     }
   ];
 
