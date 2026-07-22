@@ -5,7 +5,7 @@ export const siteConfig = {
   phone: '+91 62844 50055',
   phoneDial: 'tel:+916284450055',
   whatsappUrl: 'https://wa.me/916284450055?text=Hello%20Bibi%20Ranjit%20Kaur%2C%20I%20need%20astrology%20consultation.',
-  email: 'Kaurbibiranjit@gmail.com',
+  email: 'powerofardaas@gmail.com',
   timings: '9:00 AM - 8:00 PM (IST) | Monday to Sunday',
   address: 'Power Of Ardaas Centre, 2nd Floor, Model Town Market, Jalandhar, Punjab, India - 144003',
   registration: 'MSME Registered Udyam: UDYAM-PB-09-0128456',
