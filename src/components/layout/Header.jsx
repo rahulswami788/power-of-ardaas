@@ -69,13 +69,17 @@ export default function Header() {
   return (
     <>
       <header 
-        className="fixed top-3 md:top-4 left-0 w-full z-50 px-4 md:px-6 flex justify-center transition-all duration-500"
+        className={`fixed left-0 w-full z-50 flex justify-center transition-all duration-300 ${
+          isScrolled 
+            ? 'top-0 lg:top-4 px-0 lg:px-6' 
+            : 'top-0 lg:top-4 px-4 lg:px-6'
+        }`}
       >
         <div 
-          className={`w-full max-w-6xl flex items-center justify-between transition-all duration-500 ${
+          className={`w-full max-w-6xl flex items-center justify-between transition-all duration-300 ${
             isScrolled 
-              ? 'glass-panel px-6 py-3 rounded-full border-brand-gold/30 shadow-premium' 
-              : 'bg-transparent py-2'
+              ? 'glass-panel px-6 py-3 rounded-none lg:rounded-full border-b lg:border border-brand-gold/15 lg:border-brand-gold/30 shadow-premium' 
+              : 'bg-transparent py-4 lg:py-2'
           }`}
         >
           {/* Brand Wordmark */}

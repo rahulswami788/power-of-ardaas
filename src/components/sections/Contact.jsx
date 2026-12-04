@@ -39,7 +39,7 @@ export default function Contact() {
       const formattedMessage = `Hello Bibi Ranjit Kaur,\n\nI would like to book a consultation on Power Of Ardaas. Here are my details:\n\n✨ *Name*: ${data.name}\n📞 *Phone*: ${data.phone}\n📧 *Email*: ${data.email || 'Not Provided'}\n🔮 *Interested Service*: ${serviceName}\n✍️ *Message*: ${data.message}\n\nThank you!`;
 
       // Redirect directly to WhatsApp with pre-filled details
-      const whatsappNumber = '916284450055';
+      const whatsappNumber = '15068081335';
       const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(formattedMessage)}`;
       
       window.open(whatsappUrl, '_blank');

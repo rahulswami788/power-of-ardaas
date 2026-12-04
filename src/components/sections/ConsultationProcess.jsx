@@ -6,7 +6,7 @@ export default function ConsultationProcess() {
     {
       step: '1',
       title: 'Initiate Contact',
-      desc: 'Submit your query on our secure site form, call directly, or text our WhatsApp line at +91 62844 50055.'
+      desc: 'Submit your query on our secure site form, call directly, or text our WhatsApp line at +1 506 808 1335.'
     },
     {
       step: '2',

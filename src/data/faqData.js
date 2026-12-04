@@ -27,7 +27,7 @@ export const faqData = [
     id: 'faq-5',
     category: 'General',
     question: 'How do I contact Bibi Ranjit Kaur?',
-    answer: 'You can directly contact Bibi Ranjit Kaur by calling her or messaging on WhatsApp at +91 62844 50055. This is her official primary contact number used for all consultation scheduling.'
+    answer: 'You can directly contact Bibi Ranjit Kaur by calling her or messaging on WhatsApp at +1 506 808 1335. This is her official primary contact number used for all consultation scheduling.'
   },
   {
     id: 'faq-6',
