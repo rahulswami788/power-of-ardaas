@@ -21,7 +21,7 @@ export const faqData = [
     id: 'faq-4',
     category: 'General',
     question: 'Where is your physical office located?',
-    answer: 'Our main spiritual consultation centre is situated at 2nd Floor, Model Town Market, Jalandhar, Punjab, India - 144003. Consultations are available both in-person (via prior appointments) and online (via Call and WhatsApp).'
+    answer: 'Our main spiritual consultation centre is situated near Gurudwara Sahib The Sikh Cultural Society Inc., 95-30 118th St, South Richmond Hill, NY 11419, United States. Consultations are available both in-person (via prior appointments) and online (via Call and WhatsApp).'
   },
   {
     id: 'faq-5',

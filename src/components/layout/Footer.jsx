@@ -122,7 +122,7 @@ export default function Footer() {
           <ul className="space-y-4 text-xs md:text-sm text-brand-cream/80">
             <li className="flex items-start gap-2.5">
               <span className="text-brand-gold mt-0.5">📍</span>
-              <span>{siteConfig.address}</span>
+              <a href={siteConfig.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold transition-colors">{siteConfig.address}</a>
             </li>
             <li className="flex items-center gap-2.5">
               <span className="text-brand-gold">📞</span>

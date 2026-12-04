@@ -205,7 +205,7 @@ export default function Contact() {
               </li>
               <li className="flex gap-2">
                 <span className="text-brand-gold">📍</span>
-                <span>{siteConfig.address}</span>
+                <a href={siteConfig.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold transition-colors">{siteConfig.address}</a>
               </li>
               <li className="flex gap-2">
                 <span className="text-brand-gold">🔒</span>

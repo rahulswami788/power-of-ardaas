@@ -35,11 +35,11 @@ export default function SeoHead() {
     'url': canonicalUrl,
     'address': {
       '@type': 'PostalAddress',
-      'streetAddress': '2nd Floor, Model Town Market',
-      'addressLocality': 'Jalandhar',
-      'addressRegion': 'Punjab',
-      'postalCode': '144003',
-      'addressCountry': 'IN'
+      'streetAddress': '95-30 118th St',
+      'addressLocality': 'South Richmond Hill',
+      'addressRegion': 'NY',
+      'postalCode': '11419',
+      'addressCountry': 'US'
     },
     'openingHoursSpecification': {
       '@type': 'OpeningHoursSpecification',
